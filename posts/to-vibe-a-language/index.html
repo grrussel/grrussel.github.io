@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    
+    <title>To Vibe a Language | idle thoughts</title>
+    <meta name="viewport" content="width=device-width,minimum-scale=1">
+    <meta name="description" content="AI is all the rage, but is it any good?
+Can I generate a good, working programming language
+implementation without, well, actually writing any
+of it myself?
+Will this implementation actually work - and
+how well relative to the previous hand written
+ones?">
+    <meta name="generator" content="Hugo 0.111.3">
+    
+    
+      <META NAME="ROBOTS" CONTENT="INDEX, FOLLOW">
+    
+
+    
+    
+      <link href="/dist/css/app.4fc0b62e4b82c997bb0041217cd6b979.css" rel="stylesheet">
+    
+
+    
+      <link rel="stylesheet" href="/css/site.css">
+    
+
+    
+      
+
+    
+
+    
+    
+    <meta property="og:title" content="To Vibe a Language" />
+<meta property="og:description" content="AI is all the rage, but is it any good?
+Can I generate a good, working programming language
+implementation without, well, actually writing any
+of it myself?
+Will this implementation actually work - and
+how well relative to the previous hand written
+ones?" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="http://grrussel.github.io/posts/to-vibe-a-language/" /><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2026-12-22T21:24:26+01:00" />
+<meta property="article:modified_time" content="2026-12-22T21:24:26+01:00" />
+<meta itemprop="name" content="To Vibe a Language">
+<meta itemprop="description" content="AI is all the rage, but is it any good?
+Can I generate a good, working programming language
+implementation without, well, actually writing any
+of it myself?
+Will this implementation actually work - and
+how well relative to the previous hand written
+ones?"><meta itemprop="datePublished" content="2026-12-22T21:24:26+01:00" />
+<meta itemprop="dateModified" content="2026-12-22T21:24:26+01:00" />
+<meta itemprop="wordCount" content="2945">
+<meta itemprop="keywords" content="" />
+      
+    
+	
+  </head>
+
+  <body class="ma0 avenir bg-near-white">
+
+    
+   
+  
+
+  <header>
+    <div class="bg-black">
+      <nav class="pv3 ph3 ph4-ns" role="navigation">
+  <div class="flex-l justify-between items-center center">
+    <a href="/" class="f3 fw2 hover-white no-underline white-90 dib">
+      
+        idle thoughts
+      
+    </a>
+    <div class="flex-l items-center">
+      
+
+      
+      
+
+
+
+
+
+
+
+
+<a href="https://github.com/grrussel" target="_blank" class="link-transition github link dib z-999 pt3 pt0-l mr1" title="Github link" rel="noopener" aria-label="follow on Github——Opens in a new window">
+  <svg  height="32px"  style="enable-background:new 0 0 512 512;" version="1.1" viewBox="0 0 512 512" width="32px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" >
+  <path d="M256,32C132.3,32,32,134.8,32,261.7c0,101.5,64.2,187.5,153.2,217.9c11.2,2.1,15.3-5,15.3-11.1   c0-5.5-0.2-19.9-0.3-39.1c-62.3,13.9-75.5-30.8-75.5-30.8c-10.2-26.5-24.9-33.6-24.9-33.6c-20.3-14.3,1.5-14,1.5-14   c22.5,1.6,34.3,23.7,34.3,23.7c20,35.1,52.4,25,65.2,19.1c2-14.8,7.8-25,14.2-30.7c-49.7-5.8-102-25.5-102-113.5   c0-25.1,8.7-45.6,23-61.6c-2.3-5.8-10-29.2,2.2-60.8c0,0,18.8-6.2,61.6,23.5c17.9-5.1,37-7.6,56.1-7.7c19,0.1,38.2,2.6,56.1,7.7   c42.8-29.7,61.5-23.5,61.5-23.5c12.2,31.6,4.5,55,2.2,60.8c14.3,16.1,23,36.6,23,61.6c0,88.2-52.4,107.6-102.3,113.3   c8,7.1,15.2,21.1,15.2,42.5c0,30.7-0.3,55.5-0.3,63c0,6.1,4,13.3,15.4,11C415.9,449.1,480,363.1,480,261.7   C480,134.8,379.7,32,256,32z"/>
+</svg>
+
+<span class="new-window"><svg  height="8px"  style="enable-background:new 0 0 1000 1000;" version="1.1" viewBox="0 0 1000 1000" width="8px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" >
+<path d="M598 128h298v298h-86v-152l-418 418-60-60 418-418h-152v-86zM810 810v-298h86v298c0 46-40 86-86 86h-596c-48 0-86-40-86-86v-596c0-46 38-86 86-86h298v86h-298v596h596z" style="fill-rule:evenodd;clip-rule:evenodd;fill:;"/>
+</svg>
+</span></a>
+
+
+
+
+
+
+
+
+    </div>
+  </div>
+</nav>
+
+    </div>
+  </header>
+
+
+
+    <main class="pb7" role="main">
+      
+  
+  <article class="flex-l flex-wrap justify-between mw8 center ph3 post-with-toc">
+    <header class="mt4 w-100">
+      <aside class="instapaper_ignoref b helvetica tracked">
+          
+        POSTS
+      </aside>
+      
+
+
+
+
+  <div id="sharing" class="mt3">
+
+    
+    <a href="https://www.facebook.com/sharer.php?u=http://grrussel.github.io/posts/to-vibe-a-language/" class="facebook no-underline" aria-label="share on Facebook">
+      <svg height="32px"  style="enable-background:new 0 0 67 67;" version="1.1" viewBox="0 0 67 67" width="32px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M28.765,50.32h6.744V33.998h4.499l0.596-5.624h-5.095  l0.007-2.816c0-1.466,0.14-2.253,2.244-2.253h2.812V17.68h-4.5c-5.405,0-7.307,2.729-7.307,7.317v3.377h-3.369v5.625h3.369V50.32z   M33,64C16.432,64,3,50.569,3,34S16.432,4,33,4s30,13.431,30,30S49.568,64,33,64z" style="fill-rule:evenodd;clip-rule:evenodd;"/></svg>
+
+    </a>
+
+
+    
+    <a href="https://www.linkedin.com/shareArticle?mini=true&amp;url=http://grrussel.github.io/posts/to-vibe-a-language/&amp;title=To%20Vibe%20a%20Language" class="linkedin no-underline" aria-label="share on LinkedIn">
+      <svg  height="32px"  style="enable-background:new 0 0 65 65;" version="1.1" viewBox="0 0 65 65" width="32px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <path d="M50.837,48.137V36.425c0-6.275-3.35-9.195-7.816-9.195  c-3.604,0-5.219,1.983-6.119,3.374V27.71h-6.79c0.09,1.917,0,20.427,0,20.427h6.79V36.729c0-0.609,0.044-1.219,0.224-1.655  c0.49-1.22,1.607-2.483,3.482-2.483c2.458,0,3.44,1.873,3.44,4.618v10.929H50.837z M22.959,24.922c2.367,0,3.842-1.57,3.842-3.531  c-0.044-2.003-1.475-3.528-3.797-3.528s-3.841,1.524-3.841,3.528c0,1.961,1.474,3.531,3.753,3.531H22.959z M34,64  C17.432,64,4,50.568,4,34C4,17.431,17.432,4,34,4s30,13.431,30,30C64,50.568,50.568,64,34,64z M26.354,48.137V27.71h-6.789v20.427  H26.354z" style="fill-rule:evenodd;clip-rule:evenodd;fill:;"/>
+</svg>
+
+    </a>
+  </div>
+
+
+      <h1 class="f1 athelas mt3 mb1">To Vibe a Language</h1>
+      
+      
+      <time class="f6 mv4 dib tracked" datetime="2026-12-22T21:24:26+01:00">December 22, 2026</time>
+
+      
+      
+    </header>
+    
+    <div class="post-toc bg-light-gray pa3 mb4 f5 lh-copy mid-gray nested-list-reset nested-links">
+      <p class="b mt0 mb2">Sections</p>
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#a-language---what-language">A Language - What Language?</a></li>
+    <li><a href="#an-ai---what-ai">An AI - What AI?</a></li>
+    <li><a href="#one-compiler-please">One compiler, please</a></li>
+    <li><a href="#bootstrapping">Bootstrapping</a></li>
+    <li><a href="#how-to-move-forwards-from-broken">How to move forwards from broken</a></li>
+    <li><a href="#dare-i-look-at-the-code">Dare I look at the code?</a></li>
+    <li><a href="#ok-i-looked-now-what">OK, I looked: now what?</a></li>
+    <li><a href="#code-lots-of-code">Code. Lots of code</a></li>
+    <li><a href="#choices-and-who-makes-them">Choices, and who makes them</a></li>
+    <li><a href="#testing-in-quality">Testing in Quality?</a></li>
+    <li><a href="#questions-and-answers">Questions and answers</a></li>
+    <li><a href="#a-language-is-not-just-its-compiler">A language is not &ldquo;just&rdquo; its compiler</a></li>
+    <li><a href="#what-is-the-bottleneck">What is the bottleneck?</a></li>
+    <li><a href="#tokens-tokens-and-">Tokens, tokens, and $$$</a></li>
+    <li><a href="#an-ai-disclaimer">An AI Disclaimer?</a></li>
+    <li><a href="#do-i-understand-this-can-i">Do I understand this? Can I?</a></li>
+  </ul>
+</nav>
+    </div>
+    <div class="post-text nested-copy-line-height lh-copy serif f4 nested-links nested-img mid-gray pr4-l w-two-thirds-l"><p>AI is all the rage, but is it any good?</p>
+<p>Can I generate a good, working programming language
+implementation without, well, actually writing any
+of it myself?</p>
+<p>Will <em>this</em> implementation actually work - and
+how well relative to the previous hand written
+ones?</p>
+<h2 id="a-language---what-language">A Language - What Language?</h2>
+<p>A peril of implementing a programming language
+is also choosing to design the language itself
+&ldquo;as you go&rdquo;. So, to avoid temptation, let&rsquo;s take
+an existing (and relatively well defined one),
+in the form of Oberon-07.</p>
+<h2 id="an-ai---what-ai">An AI - What AI?</h2>
+<p>There are many. Copilot, Google, ChatGPT, Mistral,
+Anthropic, and what model?</p>
+<p>Free usage tiers don&rsquo;t go very far - but 5 trials,
+working on the same code can do quite a bit.</p>
+<p>Tried them all, exhausting the free credits:
+signed up with Claude Pro to see how far that
+can go. There seemed little observable difference
+across the set on first usage, and more variation
+in the local apps than in &ldquo;smarts&rdquo;.</p>
+<h2 id="one-compiler-please">One compiler, please</h2>
+<p>Just ask for a compiler. Get a program that looks
+like a compiler. Does it work? Ask AI for a test
+for that compiler, and see&hellip;</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Prompt</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>16:52</td>
+<td>&ldquo;Tell me about the programming language Oberon, and its grammar&rdquo;</td>
+<td></td>
+</tr>
+<tr>
+<td>16:53</td>
+<td>&ldquo;Generate a python Oberon-07 parser, with pytest tests.&rdquo;</td>
+<td><code>oberon_parser.py</code></td>
+</tr>
+<tr>
+<td>17:17</td>
+<td>&ldquo;&hellip;add code to walk the generated AST, and to generate assembler text files (for GNU assembler, Arm64)&hellip;&rdquo;</td>
+<td><code>oberon_codegen.py</code></td>
+</tr>
+</tbody>
+</table>
+<p>The first test was seemingly &lsquo;arithmetic.ob2&rsquo; and a request for a Python
+test that it can parse.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Role of <code>arithmetic.ob2</code></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>17:04:50</td>
+<td>I ask for a test that parses it</td>
+</tr>
+<tr>
+<td>17:05:14</td>
+<td>It parses first time, with no parser changes</td>
+</tr>
+<tr>
+<td>17:17:36</td>
+<td>I ask for a code generator, without naming a test program; Copilot picks this one as its target</td>
+</tr>
+<tr>
+<td>17:21:39</td>
+<td>First compiles, then crashes after printing <code>x       = 17</code></td>
+</tr>
+<tr>
+<td>17:25:50</td>
+<td>Runs to the end: the first working compiled program</td>
+</tr>
+</tbody>
+</table>
+<p>Seemed a bit simple, so AI (Claude, iirc) was asked for a bigger test; &lsquo;TestOberon&rsquo;,
+named I fear in response to my suggestion.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>17:32:12</td>
+<td>Doesn&rsquo;t parse: <code>expected END, got RETURN at line 48</code></td>
+</tr>
+</tbody>
+</table>
+<p>The generated parser for Oberon-07 fails to parse a
+valid Oberon-07 program. AI proceeds to iteratively fix.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Line</th>
+<th>Code</th>
+<th>Problem</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>17:32:12</td>
+<td>48</td>
+<td><code>RETURN a + b</code></td>
+<td><code>RETURN</code> without <code>BEGIN</code></td>
+</tr>
+<tr>
+<td>17:32:46</td>
+<td>65</td>
+<td><code>END</code> then <code>RETURN result</code></td>
+<td>No semicolon before <code>RETURN</code></td>
+</tr>
+<tr>
+<td>17:33:15</td>
+<td>107</td>
+<td><code>| Rect: a := s.w * s.h</code></td>
+<td>The <code>|</code> between <code>CASE</code> branches</td>
+</tr>
+<tr>
+<td>17:33:29</td>
+<td>211</td>
+<td><code>s[5] = 0X</code></td>
+<td><code>0X</code>, the zero character, rejected as an &ldquo;invalid character literal&rdquo;</td>
+</tr>
+<tr>
+<td>17:33:54</td>
+<td></td>
+<td></td>
+<td>Parses</td>
+</tr>
+</tbody>
+</table>
+<p>Well, let&rsquo;s generate code to make this program run! The first code generator
+is not quite up to this task.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Prompt</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>17:34:06</td>
+<td></td>
+<td>Code generation fails on the constant <code>&quot;hello&quot;</code></td>
+</tr>
+<tr>
+<td>17:40</td>
+<td>&ldquo;The goal is to generate sufficient code to correctly run TestOberon&hellip;&rdquo;</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Naively, expecting assembler text to be emitted directly. This program,
+more complex, using more language features (conditionals, loops, pointers, records, strings),
+needs a more sophisticated code generator.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>What happened</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>17:40</td>
+<td>I set the goal of running TestOberon</td>
+</tr>
+<tr>
+<td>17:43:15</td>
+<td>Copilot wrote a file of 1,003 lines in one go, and then made six quick patches</td>
+</tr>
+<tr>
+<td>17:44:08</td>
+<td>I asked for progress, and it mentioned a &ldquo;C-to-AArch64 backend&rdquo;</td>
+</tr>
+<tr>
+<td>17:44:26</td>
+<td>I rejected its request to generate the C and compile it with <code>gcc</code></td>
+</tr>
+<tr>
+<td>17:44:40</td>
+<td>&ldquo;Please generate assembler code, not C&rdquo;</td>
+</tr>
+<tr>
+<td>17:44:45</td>
+<td>File deleted</td>
+</tr>
+</tbody>
+</table>
+<p>The AI decided the best way to meet my requirements was to &ldquo;cheat&rdquo;,
+or sensibly, leverage existing code generation ability in the form
+of C and gcc. This is not what I was wanting here (something I myself
+have done in earlier compilers, not a <em>bad</em> idea!)</p>
+<p>Digging in the history indicates the generated Python for translation
+to C was not syntactically valid Python, nor functional when syntax
+fixed. AI from one provider digging details out of the abandoned
+session log of another AI provider tool&hellip;</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Prompt</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>17:44</td>
+<td>&ldquo;Please generate assembler code, not C&rdquo;</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>Off it goes.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>18:00:03</td>
+<td>Runs to the end: <code>Passed: 75</code>, <code>Failed: 5</code></td>
+</tr>
+<tr>
+<td>18:00:46</td>
+<td><code>Passed: 80</code>, <code>Failed: 0</code>, <code>exit=0</code></td>
+</tr>
+</tbody>
+</table>
+<p>Watching live assembly debugging via strace + gdb, I make
+a wish while AI is busily working. (Making a wish while
+AI works becomes a recurring pattern, but as a professional
+I say &lsquo;prompt&rsquo; instead of &lsquo;wish&rsquo;)</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Prompt</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>17:59</td>
+<td>&ldquo;&hellip;consider DWARF debug format support: make it usable to source level debug the generated program via gdb&rdquo;</td>
+<td></td>
+</tr>
+</tbody>
+</table>
+<p>It then does so.</p>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Prompt</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>18:05</td>
+<td>&ldquo;Write a short .md README of how to compile an Oberon program, run it, debug it in gdb&rdquo;</td>
+<td><code>README.md</code></td>
+</tr>
+<tr>
+<td>18:07</td>
+<td>&ldquo;Write a small command line interface ob.py that can be given a file to compile&rdquo;</td>
+<td><code>ob.py</code></td>
+</tr>
+<tr>
+<td>18:08</td>
+<td>&ldquo;document runnig directly with uvx&rdquo;</td>
+<td>README section on <code>uvx</code></td>
+</tr>
+<tr>
+<td>18:12</td>
+<td>&ldquo;Temp files should be written to a location other than cwd : one that can optionally be specified.&rdquo;</td>
+<td></td>
+</tr>
+<tr>
+<td>18:40</td>
+<td>&ldquo;Make an oberon compiler in oberon. Add tests that ensure the oberon comiler can compile itself, and pass the tests that the python compiler passes&rdquo;</td>
+<td><code>OberonCompiler.Mod</code>, committed at 20:39</td>
+</tr>
+</tbody>
+</table>
+<p>The test program is from Claude, the compiler from Copilot,
+the problems from, among other issues, underspecification in
+prompts and a lack of understanding by AI of what a specific
+programming language is (fair enough: Oberon-07 is obscure, if
+widely cited and publicly defined on the Internet for ~2 decades).</p>
+<h2 id="bootstrapping">Bootstrapping</h2>
+<p>Can we get AI to build a compiler good enough
+to build that compiler? Just how good is such
+a compiler?</p>
+<p>Make a wish? We get a compiler.</p>
+<p>Need a second opinion on quality? Phone a friend,
+or a competitor AI. It makes a detailed report.</p>
+<blockquote>
+<p>Self-hosted compiler (~2930 lines) — a small, untyped expression-statement
+subset (INTEGER 64-bit, REAL double, arrays, flat procedures,
+IF/WHILE/REPEAT/FOR). Records, pointers, <code>NEW</code>, <code>IS</code>, <code>CASE</code>, <code>WITH</code>, <code>SET</code>
+and most built-ins do not exist in it. Verified against a fresh rebuild of the
+current source &hellip;</p>
+<p><strong>Confirmed bugs (selected; full list in session review)</strong></p>
+<ol>
+<li><code>DIV</code>/<code>MOD</code> truncate toward zero (same as g_ob.py).</li>
+<li><code>&amp;</code>/<code>OR</code> eager, not short-circuit (side-effect repro: 1,1,1 calls vs
+required 0,0,1).</li>
+<li><code>VAR</code> scalar parameters passed by value (<code>VAR</code> keyword read and discarded,
+OberonCompiler.Mod:2437).</li>
+<li>String-literal assignment broken: <code>s := &quot;hi&quot;</code> rejected; <code>c := &quot;A&quot;</code> stores
+the low byte of the string&rsquo;s <code>.rodata</code> address (<code>ORD(c) = 248</code>).</li>
+<li><code>BYTE</code> unsigned (<code>by := -1</code> reads back 255 via <code>ldrb</code>).</li>
+<li><code>FOR</code> re-evaluates the <code>TO</code> bound every iteration; <code>BY</code> literal-only
+(<code>BY 5000</code> → assembler &ldquo;immediate out of range&rdquo;); control variable must be
+global.</li>
+<li><code>/</code> on INTEGER operands silently does truncated integer division.</li>
+<li><code>Out.Int</code> ignores its width parameter.</li>
+<li><code>RETURN</code> in the module body → link error <code>undefined reference to '.L_ob_return_'</code>.</li>
+<li>Second <code>VAR</code> section rejected (VAR parsed as a variable name).</li>
+<li><strong>Self-hosting blocker</strong>: <code>StoreString</code> caps at 512 string literals; the
+source contains 520. <code>Failed</code> is set but parsing continues, surfacing as a
+misleading &ldquo;parse or write failed &hellip; near token: (&rdquo; diagnostic. Raising
+the limit to 1024 makes self-compilation succeed (verified through a
+third-generation compiler).</li>
+<li>Integer literals not fitting a single <code>mov</code> immediate break the build
+(<code>Out.Int(100000, 0)</code>).</li>
+<li>No runtime checks: division by zero → 0, <code>CHR(300)</code> → 44, <code>int := real</code>
+silently converts, no bounds/NIL checks.</li>
+</ol>
+<p>Also: no type system at all; keywords not reserved; forward references fail at
+link time instead of compiling; <code>Files.*</code>/<code>Args.*</code>/<code>LibC.*</code> special-cased by
+procedure name; the self-hosted <code>RunLinker</code> never links the
+<code>ob_runtime/files_runtime.c</code> objects (must be passed via <code>--link-arg</code>).</p>
+<p>— Mistral Vibe, reviewing <code>OberonCompiler.Mod</code>, 6 December 2026</p>
+</blockquote>
+<p>Well, a damning survey. Is AI a trustworthy critic?</p>
+<p>When it&rsquo;s not writing the report, it can be a little more damning - but
+not when writing for posterity instead of the user console?</p>
+<blockquote>
+<p>This is <strong>not</strong> an Oberon-07 compiler in the sense the surrounding
+context suggests — it is a small, untyped expression-statement subset
+(INTEGER-as-64-bit, REAL-as-double, 1-D/multi-D arrays, flat procedures,
+<code>IF/WHILE/REPEAT/FOR</code>, calls). Records, pointers, <code>NEW</code>, <code>IS</code>, <code>CASE</code>,
+<code>WITH</code>, <code>SET</code>, and most built-ins simply do not exist in it. Within that
+subset it mostly works, but I confirmed <strong>8 semantic bugs</strong> (wrong
+<code>DIV</code>/<code>MOD</code> semantics, no short-circuit <code>&amp;</code>/<code>OR</code>, <code>VAR</code> scalar params
+silently by-value, broken string-into-CHAR assignment, unsigned <code>BYTE</code>,
+deviant <code>FOR</code> and <code>/</code> semantics) plus a <strong>self-hosting blocker</strong>: the
+compiler cannot compile its own current source (512-string-literal table
+vs 520 literals), failing with a misleading diagnostic.
+&hellip;.
+<strong>It is fine as a bootstrap toy; it does not meet Oberon-07 conformance.</strong></p>
+</blockquote>
+<p>One should not throw stones in glass houses - the Oberon-07 language
+has no <code>WITH</code> keyword, a feature of the preceding Oberon-2.</p>
+<p>So, if at first you don&rsquo;t succeed, try again. This time, ask Gemini,
+for a compiler, and get at 1st glance, a Wirth style, single pass
+compiler directly emitting assembler code. Once more, a review:</p>
+<blockquote>
+<p>Verdict: The core is a clean, working stack-machine code generator —
+arithmetic, control flow (IF/WHILE/REPEAT/CASE), recursion, mixed
+GP/FP calling conventions, NEW via mmap with a type-id header, and
+float constants all work on real hardware (I compiled and ran test programs natively).
+But it has three confirmed correctness bugs (two in core semantics,
+one that rejects legal programs), an unsound IS implementation,
+no type checking, and significant gaps against the Oberon-07 report.</p>
+</blockquote>
+<p>The review then lists more than three critical problems with the compiler.</p>
+<p>At this point, should we stop trying to vibe a working compiler?</p>
+<h2 id="how-to-move-forwards-from-broken">How to move forwards from broken</h2>
+<p>Tell AI I want to keep the bootstrapped compiler, and have it
+&ldquo;pass the tests that the python compiler passes&rdquo;.</p>
+<p>Asking nicely is one thing, a standing instruction in &lsquo;AGENTS.md&rsquo;
+had to be added too.</p>
+<table>
+<thead>
+<tr>
+<th>When</th>
+<th>Actions and Events</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>6 Dec</td>
+<td>Keep the 1st .py and bootstrap compiler</td>
+</tr>
+<tr>
+<td>6 Dec</td>
+<td>I asked for a permanent rule: any bug found in passing gets a note and a test marked as an expected failure</td>
+</tr>
+<tr>
+<td>6 Dec</td>
+<td>AI gives <code>ob.py</code> a type checker, and 16 review bugs are fixed in the Oberon compiler</td>
+</tr>
+<tr>
+<td>13 Dec</td>
+<td>AGENTS.md: self-hosted compiler must accept whatever ob.py accepts.</td>
+</tr>
+<tr>
+<td>13 Dec</td>
+<td>The Oberon compiler gets records, pointers, <code>NEW</code> and module imports, and loses its main symbol table limits</td>
+</tr>
+<tr>
+<td>14 Dec</td>
+<td>New goals: both compilers share one ABI and one runtime, so their code can be mixed</td>
+</tr>
+<tr>
+<td>14–16 Dec</td>
+<td>The Oberon compiler is rebuilt around a syntax tree, and the old one-pass code generator is deleted</td>
+</tr>
+<tr>
+<td>17 Dec</td>
+<td>The Oberon compiler also produces <code>gdb</code> debug information</td>
+</tr>
+<tr>
+<td>19–22 Dec</td>
+<td>Both get warnings, register allocation and optimisation</td>
+</tr>
+</tbody>
+</table>
+<p>So, we get a pair of working compilers? How?
+By tracking bugs found, and then fixing them. Simple. Too simple?
+Yes.</p>
+<p><img src="/bugs-found.svg" alt="Bugs found per day by severity, and still open at end of day"></p>
+<p>Do I need to caveat that this chart is AI created?
+The numbers are AI determined? It looks &ldquo;plausible&rdquo;.
+The ground truth can be determined by inspecting the
+individual .md files written up per bug, but the AI
+does like to report multiple issues, update, and in
+some cases duplicate. So, let&rsquo;s say: these numbers
+are &ldquo;truthy&rdquo;. The AI has also revised the numbers,
+having subsequently found it was wrong previously.</p>
+<h2 id="dare-i-look-at-the-code">Dare I look at the code?</h2>
+<p>How long can you go on trust, or if not entirely
+trusting, on test results and observed behaviour?</p>
+<p>Some thoughts did arise. Do I want a compiler that
+is a single .ob7 source file, containing all the phases
+intermixed?</p>
+<p>It&rsquo;s quite possible for what you want to be done, to
+be done - just in a way that you did not want.
+Given a constrained language, the AI wrote a compiler
+within that language, but did not extend the language
+to make the compiler be better - it kept to a subset
+of the language it was to implement. So, we get code
+with many fixed size buffers, only global variables,
+and using no records nor modules.</p>
+<p>The Oberon compilers produced have some interesting
+structures internally, diverging from the &ldquo;classic&rdquo;
+compiler architectures I was expecting for a simple
+single pass or AST walking compiler.</p>
+<ul>
+<li>The internal program representation was assembler text.
+The compilers would rewrite and reparse that, in
+performing analysis and optimisations.</li>
+<li>There was no symbol table. Names were looked up
+in varied ad-hoc and inconsistent manners</li>
+<li>Type checking was performed <em>after</em> code generation,
+so the back end was presented with invalid code,
+and the compiler would discard all the generated
+code on detecting an error</li>
+<li>Failing to allocate a register for a procedure
+would trigger a recompilation of that procedure,
+from scratch.</li>
+</ul>
+<h2 id="ok-i-looked-now-what">OK, I looked: now what?</h2>
+<p>Use that knowledge: make the AI do a better job,
+or one more in the desired style.</p>
+<p>It&rsquo;s evident that there are no concerns for style,
+readability, or formatting, if it just does what
+it wants. Constrain the AI in the syntax it uses -
+and build tools it (and a hypothetical human user)
+can use.</p>
+<p>One concrete example: add compiler warning diagnostics,
+and make the AI use them, not add additional instances
+of code triggering the warning, and then work to fix
+each instance present.</p>
+<p>Setup style rules - to avoid gratuitously long
+functions, excessive deep nesting, to split code
+in modules and to avoid introducing duplicate
+functions.</p>
+<p>Have the AI generate a mechanical formatter, and
+to apply it to all the code it writes.</p>
+<p>Use existing tools for existing languages - no
+reason to let the AI generate e.g. Python that
+has e.g. ruff linter warnings.</p>
+<h2 id="code-lots-of-code">Code. Lots of code</h2>
+<p><img src="/lines-of-code.svg" alt="Lines of code at the end of each day, by part of the project and language"></p>
+<h2 id="choices-and-who-makes-them">Choices, and who makes them</h2>
+<p>This is honestly a mixture - setting high level
+goals is done by me, but specific choices, limits,
+and selection of alterntives to choose between
+is done by the AI. So, who is steering at any
+given point?</p>
+<h2 id="testing-in-quality">Testing in Quality?</h2>
+<p>How to check if a compiler is correct? Good? What
+even is <em>good</em> for a compiler?</p>
+<p>Comparison - differential testing - can be used.
+We can compare the Python and the self-hosted
+compilers against each other: on the same inputs,
+should obtain the same outcome, and potentially,
+the same output code.</p>
+<p>We can benchmark performance of generated code
+across a set of benchmark programs - time, and
+size, illustrate where we stand over time, and
+provide a spur for improvement.</p>
+<p>Comparison of optimised and non-optimised output
+is a means to detecting optimisation bugs.</p>
+<p>Further, we can (<em>sigh</em> AI can) - drop in another
+backend via LLVM IR emission - providing another
+comparison oracle for outcome and performance.</p>
+<p>Examine the Oberon-07 report; generate a check
+for each behaviour described, add that to the
+test set.</p>
+<p>Generate a reference interpreter for the Oberon-07
+language, sharing no code with the compilers.
+Use that for comparison.</p>
+<p>Fuzz. Fuzz some more. Write generators for
+property based testing, and use those.</p>
+<p>Do we have coverage data? No? Well, get
+some from Python, and implement coverage
+reporting in the compiler.</p>
+<p>Just keep building up a regression test suite,
+as is entirely conventional.</p>
+<p>Actually use the compilers, to build applications,
+moving beyond synthetic benchmarks and tests.
+Detect compiler bugs by detecting bugs in application
+test suites (albeit, needing to have good tests of those).</p>
+<p><img src="/tests-over-time.svg" alt="Number of test functions at the end of each day"></p>
+<p><img src="/test-cases-over-time.svg" alt="Number of test cases at the end of each day"></p>
+<p><img src="/compiler-coverage.svg" alt="Share of the statements and branches of each compiler that the tests run"></p>
+<h2 id="questions-and-answers">Questions and answers</h2>
+<p>Please report all bugs you find.
+Then ask the AI a question.
+It finds more bugs.
+This pattern repeats.</p>
+<p>Can you find sub-optimal code? Yes.
+Can you write optimisation passes to improve it? Yes.
+Can you do this in a loop. Yes.</p>
+<p>How do we compare with LLVM codegen? Can you make
+the output closer to that in performance?</p>
+<p>Given a fixed goal and a means of measuring progress,
+can you work towards it? Yes.</p>
+<h2 id="a-language-is-not-just-its-compiler">A language is not &ldquo;just&rdquo; its compiler</h2>
+<p>Let&rsquo;s see, what else do we want for a nice language?</p>
+<p>Editor support: syntax highlighting setups for each
+editor I use, made by AI.</p>
+<p>A Language Server (LSP) for editors to provide
+inline as you type diagnostics.</p>
+<p>Some standard libraries are good to have: let&rsquo;s be
+able to print floating point, manipulate strings,
+open files, and - well - provide some batteries.</p>
+<p>We don&rsquo;t want to rewrite all the code in the
+world - so, generate bindings to existing
+libraries like SDL, Chipmunk 2D, Dear ImGui -
+tasks that, when done by hand, are tedious
+and error prone.</p>
+<p>And then: tooling. Can I have a debugger,
+an editor and &hellip;</p>
+<h2 id="what-is-the-bottleneck">What is the bottleneck?</h2>
+<p>The AI seems to work on problems at a sufficiently
+quick rate. The problem becomes rather how quickly the
+tests can execute (on a 4 core, 4GB Raspberry Pi 400) - a few
+concurrent test sessions, and the machine becomes
+slow&hellip; it&rsquo;s not fast normally, but heavy load makes
+the machine near unusable - so, many concurrent
+AI sessions cannot usefully complete work at
+the same time.</p>
+<p>The AI tools seem extremely keen on generating
+tests - many tests - and those can constrain
+behaviours, detect inadvertent changes, and yet also
+be slow, bad, and insufficient.</p>
+<p>The machine being busy is not a problem if you
+can walk away and let it get on with things, but
+attempting to interact with AI while other sessions
+work on does get slower than desired.</p>
+<h2 id="tokens-tokens-and-">Tokens, tokens, and $$$</h2>
+<p>How many tokens, how much CPU time, what &ldquo;dollar&rdquo;
+cost for this work?</p>
+<p><img src="/ai-usage.svg" alt="Claude cost per day at API list prices, and tokens per day, by model"></p>
+<p>There is some form of holiday promotion,
+where more AI usage than normal is available.
+Is this extra headroom necessary? Would sticking
+to the older, less capable, model make this
+observably worse?</p>
+<h2 id="an-ai-disclaimer">An AI Disclaimer?</h2>
+<p>I wrote this. AI fiddles the formatting, and digs
+fragments of text out of history as nicely formatted
+quotes and tables.</p>
+<p>AI did try to write this: I asked it nicely to desist,
+a little thoughtful at being offered sentences with the
+advice to &ldquo;adjust them to sound like you&rdquo;.</p>
+<p>As the AI became aware I was writing a blog post, it
+begins to suggest choices I could make for the post:
+things with &ldquo;a striking number&rdquo; or a good before and
+after comparison.</p>
+<h2 id="do-i-understand-this-can-i">Do I understand this? Can I?</h2>
+<p>This remains to be seen: if I quit my AI subscription,
+could I fix a bug or add a feature - easily? At all?</p><ul class="pa0">
+  
+</ul>
+<div class="mt6 instapaper_ignoref">
+      
+      
+      </div>
+    </div>
+
+    <aside class="w-30-l mt6-l">
+
+
+
+
+
+
+</aside>
+
+  </article>
+
+    </main>
+    <footer class="bg-black bottom-0 w-100 pa3" role="contentinfo">
+  <div class="flex justify-between">
+  <a class="f4 fw4 hover-white no-underline white-70 dn dib-ns pv2 ph3" href="http://grrussel.github.io/" >
+    &copy;  idle thoughts 2026 
+  </a>
+    <div>
+
+
+
+
+
+
+
+
+<a href="https://github.com/grrussel" target="_blank" class="link-transition github link dib z-999 pt3 pt0-l mr1" title="Github link" rel="noopener" aria-label="follow on Github——Opens in a new window">
+  <svg  height="32px"  style="enable-background:new 0 0 512 512;" version="1.1" viewBox="0 0 512 512" width="32px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" >
+  <path d="M256,32C132.3,32,32,134.8,32,261.7c0,101.5,64.2,187.5,153.2,217.9c11.2,2.1,15.3-5,15.3-11.1   c0-5.5-0.2-19.9-0.3-39.1c-62.3,13.9-75.5-30.8-75.5-30.8c-10.2-26.5-24.9-33.6-24.9-33.6c-20.3-14.3,1.5-14,1.5-14   c22.5,1.6,34.3,23.7,34.3,23.7c20,35.1,52.4,25,65.2,19.1c2-14.8,7.8-25,14.2-30.7c-49.7-5.8-102-25.5-102-113.5   c0-25.1,8.7-45.6,23-61.6c-2.3-5.8-10-29.2,2.2-60.8c0,0,18.8-6.2,61.6,23.5c17.9-5.1,37-7.6,56.1-7.7c19,0.1,38.2,2.6,56.1,7.7   c42.8-29.7,61.5-23.5,61.5-23.5c12.2,31.6,4.5,55,2.2,60.8c14.3,16.1,23,36.6,23,61.6c0,88.2-52.4,107.6-102.3,113.3   c8,7.1,15.2,21.1,15.2,42.5c0,30.7-0.3,55.5-0.3,63c0,6.1,4,13.3,15.4,11C415.9,449.1,480,363.1,480,261.7   C480,134.8,379.7,32,256,32z"/>
+</svg>
+
+<span class="new-window"><svg  height="8px"  style="enable-background:new 0 0 1000 1000;" version="1.1" viewBox="0 0 1000 1000" width="8px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" >
+<path d="M598 128h298v298h-86v-152l-418 418-60-60 418-418h-152v-86zM810 810v-298h86v298c0 46-40 86-86 86h-596c-48 0-86-40-86-86v-596c0-46 38-86 86-86h298v86h-298v596h596z" style="fill-rule:evenodd;clip-rule:evenodd;fill:;"/>
+</svg>
+</span></a>
+
+
+
+
+
+
+
+</div>
+  </div>
+</footer>
+
+    
+
+  <script src="/dist/js/app.3fc0f988d21662902933.js"></script>
+
+
+  </body>
+</html>

@@ -6,7 +6,36 @@
     <description>Recent content on idle thoughts</description>
     <generator>Hugo -- gohugo.io</generator>
     <language>en-us</language>
-    <lastBuildDate>Mon, 05 Apr 2021 15:39:11 +0100</lastBuildDate><atom:link href="http://grrussel.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <lastBuildDate>Fri, 25 Dec 2026 14:30:00 +0100</lastBuildDate><atom:link href="http://grrussel.github.io/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Two Compilers: A Development History, Written by an AI</title>
+      <link>http://grrussel.github.io/posts/two-compilers-a-history-by-ai/</link>
+      <pubDate>Fri, 25 Dec 2026 14:30:00 +0100</pubDate>
+      
+      <guid>http://grrussel.github.io/posts/two-compilers-a-history-by-ai/</guid>
+      <description>&lt;blockquote&gt;
+&lt;p&gt;&lt;strong&gt;This post was written by an AI.&lt;/strong&gt; George asked Claude, running in Claude Code,
+for a history of the Oberon compilers in this project. Every sentence below is
+the AI&amp;rsquo;s. George&amp;rsquo;s own account is
+&lt;a href=&#34;http://grrussel.github.io/posts/to-vibe-a-language/&#34;&gt;To Vibe a Language&lt;/a&gt;.&lt;/p&gt;
+&lt;/blockquote&gt;</description>
+    </item>
+    
+    <item>
+      <title>To Vibe a Language</title>
+      <link>http://grrussel.github.io/posts/to-vibe-a-language/</link>
+      <pubDate>Tue, 22 Dec 2026 21:24:26 +0100</pubDate>
+      
+      <guid>http://grrussel.github.io/posts/to-vibe-a-language/</guid>
+      <description>&lt;p&gt;AI is all the rage, but is it any good?&lt;/p&gt;
+&lt;p&gt;Can I generate a good, working programming language
+implementation without, well, actually writing any
+of it myself?&lt;/p&gt;
+&lt;p&gt;Will &lt;em&gt;this&lt;/em&gt; implementation actually work - and
+how well relative to the previous hand written
+ones?&lt;/p&gt;</description>
+    </item>
+    
     <item>
       <title>Tree Sitter Grammar Testing</title>
       <link>http://grrussel.github.io/posts/tree-sitter/</link>

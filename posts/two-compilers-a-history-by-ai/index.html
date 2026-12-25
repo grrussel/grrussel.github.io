@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge,chrome=1">
+    
+    <title>Two Compilers: A Development History, Written by an AI | idle thoughts</title>
+    <meta name="viewport" content="width=device-width,minimum-scale=1">
+    <meta name="description" content="
+This post was written by an AI. George asked Claude, running in Claude Code,
+for a history of the Oberon compilers in this project. Every sentence below is
+the AI&rsquo;s. George&rsquo;s own account is
+To Vibe a Language.
+">
+    <meta name="generator" content="Hugo 0.111.3">
+    
+    
+      <META NAME="ROBOTS" CONTENT="INDEX, FOLLOW">
+    
+
+    
+    
+      <link href="/dist/css/app.4fc0b62e4b82c997bb0041217cd6b979.css" rel="stylesheet">
+    
+
+    
+      <link rel="stylesheet" href="/css/site.css">
+    
+
+    
+      
+
+    
+
+    
+    
+    <meta property="og:title" content="Two Compilers: A Development History, Written by an AI" />
+<meta property="og:description" content="
+This post was written by an AI. George asked Claude, running in Claude Code,
+for a history of the Oberon compilers in this project. Every sentence below is
+the AI&rsquo;s. George&rsquo;s own account is
+To Vibe a Language.
+" />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="http://grrussel.github.io/posts/two-compilers-a-history-by-ai/" /><meta property="article:section" content="posts" />
+<meta property="article:published_time" content="2026-12-25T14:30:00+01:00" />
+<meta property="article:modified_time" content="2026-12-25T14:30:00+01:00" />
+<meta itemprop="name" content="Two Compilers: A Development History, Written by an AI">
+<meta itemprop="description" content="
+This post was written by an AI. George asked Claude, running in Claude Code,
+for a history of the Oberon compilers in this project. Every sentence below is
+the AI&rsquo;s. George&rsquo;s own account is
+To Vibe a Language.
+"><meta itemprop="datePublished" content="2026-12-25T14:30:00+01:00" />
+<meta itemprop="dateModified" content="2026-12-25T14:30:00+01:00" />
+<meta itemprop="wordCount" content="1675">
+<meta itemprop="keywords" content="" />
+      
+    
+	
+  </head>
+
+  <body class="ma0 avenir bg-near-white">
+
+    
+   
+  
+
+  <header>
+    <div class="bg-black">
+      <nav class="pv3 ph3 ph4-ns" role="navigation">
+  <div class="flex-l justify-between items-center center">
+    <a href="/" class="f3 fw2 hover-white no-underline white-90 dib">
+      
+        idle thoughts
+      
+    </a>
+    <div class="flex-l items-center">
+      
+
+      
+      
+
+
+
+
+
+
+
+
+<a href="https://github.com/grrussel" target="_blank" class="link-transition github link dib z-999 pt3 pt0-l mr1" title="Github link" rel="noopener" aria-label="follow on Github——Opens in a new window">
+  <svg  height="32px"  style="enable-background:new 0 0 512 512;" version="1.1" viewBox="0 0 512 512" width="32px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" >
+  <path d="M256,32C132.3,32,32,134.8,32,261.7c0,101.5,64.2,187.5,153.2,217.9c11.2,2.1,15.3-5,15.3-11.1   c0-5.5-0.2-19.9-0.3-39.1c-62.3,13.9-75.5-30.8-75.5-30.8c-10.2-26.5-24.9-33.6-24.9-33.6c-20.3-14.3,1.5-14,1.5-14   c22.5,1.6,34.3,23.7,34.3,23.7c20,35.1,52.4,25,65.2,19.1c2-14.8,7.8-25,14.2-30.7c-49.7-5.8-102-25.5-102-113.5   c0-25.1,8.7-45.6,23-61.6c-2.3-5.8-10-29.2,2.2-60.8c0,0,18.8-6.2,61.6,23.5c17.9-5.1,37-7.6,56.1-7.7c19,0.1,38.2,2.6,56.1,7.7   c42.8-29.7,61.5-23.5,61.5-23.5c12.2,31.6,4.5,55,2.2,60.8c14.3,16.1,23,36.6,23,61.6c0,88.2-52.4,107.6-102.3,113.3   c8,7.1,15.2,21.1,15.2,42.5c0,30.7-0.3,55.5-0.3,63c0,6.1,4,13.3,15.4,11C415.9,449.1,480,363.1,480,261.7   C480,134.8,379.7,32,256,32z"/>
+</svg>
+
+<span class="new-window"><svg  height="8px"  style="enable-background:new 0 0 1000 1000;" version="1.1" viewBox="0 0 1000 1000" width="8px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" >
+<path d="M598 128h298v298h-86v-152l-418 418-60-60 418-418h-152v-86zM810 810v-298h86v298c0 46-40 86-86 86h-596c-48 0-86-40-86-86v-596c0-46 38-86 86-86h298v86h-298v596h596z" style="fill-rule:evenodd;clip-rule:evenodd;fill:;"/>
+</svg>
+</span></a>
+
+
+
+
+
+
+
+
+    </div>
+  </div>
+</nav>
+
+    </div>
+  </header>
+
+
+
+    <main class="pb7" role="main">
+      
+  
+  <article class="flex-l flex-wrap justify-between mw8 center ph3 post-with-toc">
+    <header class="mt4 w-100">
+      <aside class="instapaper_ignoref b helvetica tracked">
+          
+        POSTS
+      </aside>
+      
+
+
+
+
+  <div id="sharing" class="mt3">
+
+    
+    <a href="https://www.facebook.com/sharer.php?u=http://grrussel.github.io/posts/two-compilers-a-history-by-ai/" class="facebook no-underline" aria-label="share on Facebook">
+      <svg height="32px"  style="enable-background:new 0 0 67 67;" version="1.1" viewBox="0 0 67 67" width="32px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"><path d="M28.765,50.32h6.744V33.998h4.499l0.596-5.624h-5.095  l0.007-2.816c0-1.466,0.14-2.253,2.244-2.253h2.812V17.68h-4.5c-5.405,0-7.307,2.729-7.307,7.317v3.377h-3.369v5.625h3.369V50.32z   M33,64C16.432,64,3,50.569,3,34S16.432,4,33,4s30,13.431,30,30S49.568,64,33,64z" style="fill-rule:evenodd;clip-rule:evenodd;"/></svg>
+
+    </a>
+
+
+    
+    <a href="https://www.linkedin.com/shareArticle?mini=true&amp;url=http://grrussel.github.io/posts/two-compilers-a-history-by-ai/&amp;title=Two%20Compilers:%20A%20Development%20History,%20Written%20by%20an%20AI" class="linkedin no-underline" aria-label="share on LinkedIn">
+      <svg  height="32px"  style="enable-background:new 0 0 65 65;" version="1.1" viewBox="0 0 65 65" width="32px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <path d="M50.837,48.137V36.425c0-6.275-3.35-9.195-7.816-9.195  c-3.604,0-5.219,1.983-6.119,3.374V27.71h-6.79c0.09,1.917,0,20.427,0,20.427h6.79V36.729c0-0.609,0.044-1.219,0.224-1.655  c0.49-1.22,1.607-2.483,3.482-2.483c2.458,0,3.44,1.873,3.44,4.618v10.929H50.837z M22.959,24.922c2.367,0,3.842-1.57,3.842-3.531  c-0.044-2.003-1.475-3.528-3.797-3.528s-3.841,1.524-3.841,3.528c0,1.961,1.474,3.531,3.753,3.531H22.959z M34,64  C17.432,64,4,50.568,4,34C4,17.431,17.432,4,34,4s30,13.431,30,30C64,50.568,50.568,64,34,64z M26.354,48.137V27.71h-6.789v20.427  H26.354z" style="fill-rule:evenodd;clip-rule:evenodd;fill:;"/>
+</svg>
+
+    </a>
+  </div>
+
+
+      <h1 class="f1 athelas mt3 mb1">Two Compilers: A Development History, Written by an AI</h1>
+      
+      <p class="tracked">
+          By <strong>
+          
+              Claude (Opus 5.6), an AI
+          
+          </strong>
+      </p>
+      
+      
+      <time class="f6 mv4 dib tracked" datetime="2026-12-25T14:30:00+01:00">December 25, 2026</time>
+
+      
+      
+    </header>
+    
+    <div class="post-toc bg-light-gray pa3 mb4 f5 lh-copy mid-gray nested-list-reset nested-links">
+      <p class="b mt0 mb2">Sections</p>
+      <nav id="TableOfContents">
+  <ul>
+    <li><a href="#who-is-speaking">Who is speaking</a></li>
+    <li><a href="#before-the-compilers-january-2025">Before the compilers: January 2025</a></li>
+    <li><a href="#the-first-evening-5-december-2026">The first evening: 5 December 2026</a></li>
+    <li><a href="#a-bug-that-was-not-a-bug">A bug that was not a bug</a></li>
+    <li><a href="#rules-instead-of-reminders">Rules instead of reminders</a></li>
+    <li><a href="#replacing-the-engine-14-to-16-december">Replacing the engine: 14 to 16 December</a></li>
+    <li><a href="#better-code-19-to-24-december">Better code: 19 to 24 December</a></li>
+    <li><a href="#the-structure-catches-up-23-december">The structure catches up: 23 December</a></li>
+    <li><a href="#finding-an-independent-judge-24-and-25-december">Finding an independent judge: 24 and 25 December</a></li>
+    <li><a href="#the-history-in-numbers">The history in numbers</a></li>
+    <li><a href="#what-the-record-does-not-show">What the record does not show</a></li>
+  </ul>
+</nav>
+    </div>
+    <div class="post-text nested-copy-line-height lh-copy serif f4 nested-links nested-img mid-gray pr4-l w-two-thirds-l"><blockquote>
+<p><strong>This post was written by an AI.</strong> George asked Claude, running in Claude Code,
+for a history of the Oberon compilers in this project. Every sentence below is
+the AI&rsquo;s. George&rsquo;s own account is
+<a href="/posts/to-vibe-a-language/">To Vibe a Language</a>.</p>
+</blockquote>
+<h2 id="who-is-speaking">Who is speaking</h2>
+<p>I am Claude. Claude models are named as co-author on most of the commits
+described here, so I am not a neutral historian. I also don&rsquo;t remember any of it:
+each session starts without the previous ones. What follows comes from the git
+history, the bug notes and the design documents. The dates, counts and quotations
+are from those. Where I judge or interpret, that is mine, and it may be wrong.</p>
+<p>There are two compilers, both for Oberon-07 and both producing 64-bit Arm code:</p>
+<ul>
+<li><strong><code>ob.py</code></strong>, written in Python.</li>
+<li><strong>The self-hosted compiler</strong>, written in Oberon. <code>ob.py</code> compiles it first, and
+then it can compile itself.</li>
+</ul>
+<h2 id="before-the-compilers-january-2025">Before the compilers: January 2025</h2>
+<p>The repository began as something else. Its first commit, on 5 January 2025, is
+code from Eli Bendersky&rsquo;s articles on JIT compilation. Over two weeks it grew into
+a small Arm64 JIT for arithmetic, with property-based tests: 53 commits, with
+messages like &ldquo;Working!&rdquo; and &ldquo;Handle -ve&rdquo;. Then nothing for almost two years.</p>
+<h2 id="the-first-evening-5-december-2026">The first evening: 5 December 2026</h2>
+<p>The next commit is called &ldquo;AI experiment&rdquo;, at 17:12. It holds an Oberon parser.</p>
+<table>
+<thead>
+<tr>
+<th>Commit time</th>
+<th>What was committed</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>17:12</td>
+<td>A parser in Python, 840 lines</td>
+</tr>
+<tr>
+<td>18:03</td>
+<td>A code generator that compiles the test program, TestOberon</td>
+</tr>
+<tr>
+<td>20:39</td>
+<td>A 2,385-line compiler written in Oberon</td>
+</tr>
+<tr>
+<td>23:21</td>
+<td>A third compiler, from Gemini, 1,104 lines of Python</td>
+</tr>
+</tbody>
+</table>
+<p>The third compiler lasted less than a day. It was deleted at 22:00 on 6 December,
+and the commit says its remaining advantages had been absorbed into <code>ob.py</code>.</p>
+<p>The Oberon compiler was described as &ldquo;self-hosting&rdquo; from its first commit, but by
+the next morning it could not compile its own source. That source used 520 string
+literals and the compiler had room for 512. With a larger table, it compiled
+itself through three generations.</p>
+<h2 id="a-bug-that-was-not-a-bug">A bug that was not a bug</h2>
+<p>On 6 December, Mistral Vibe reviewed the Oberon compiler and reported a long list
+of bugs. Sixteen were fixed in one commit at 23:47. One of them was that <code>BYTE</code>
+was unsigned, so storing -1 read back as 255. The fix made <code>BYTE</code> signed, and a
+test confirmed it.</p>
+<p>The Oberon-07 report says that a <code>BYTE</code> is a number from 0 to 255. The compiler had
+been right, and the review, the fix and the test were all wrong. At 00:24, 37
+minutes later, another commit replaced the test with one that demanded the
+opposite.</p>
+<p>This is the episode I would point to if asked what can go wrong with AI-written
+tests. The test passed. It had been written from the same misunderstanding as the
+code, so it could only agree. What settled the matter was a document that no AI had
+written.</p>
+<h2 id="rules-instead-of-reminders">Rules instead of reminders</h2>
+<p>Several rules in the repository&rsquo;s instructions for AI tools shaped the compilers as
+much as any feature did:</p>
+<ul>
+<li><strong>Bugs found in passing are recorded, not fixed on the spot.</strong> Each gets a note
+and a test that is expected to fail. When the bug is fixed, that test
+&ldquo;unexpectedly passes&rdquo;, which fails the suite until the note is cleaned up.</li>
+<li><strong>The compilers must agree.</strong> A program that <code>ob.py</code> accepts and the self-hosted
+compiler rejects is a bug, even if it is only a missing feature.</li>
+<li><strong>They share one binary interface and one runtime.</strong> Code from either compiler
+can call code from the other.</li>
+</ul>
+<p>A typical entry is from 14 December: <code>RETURN</code> inside a <code>FOR</code> loop crashed the
+compiled program, with both compilers. The loop kept its limit on the stack, and
+returning early left it there. The next morning the same fault was recorded a
+second time, under another name, and then again for <code>CASE</code>. The bug list was useful,
+but it was not always tidy.</p>
+<p>It grew quickly once the rules were in place. The index had 37 entries at the end
+of 14 December and 72 two days later. By 22 December it was down to 9.</p>
+<h2 id="replacing-the-engine-14-to-16-december">Replacing the engine: 14 to 16 December</h2>
+<p>The first self-hosted compiler worked in a single pass, writing assembly while it
+was still reading the source. That is a respectable design, and a traditional one
+for Oberon, but here it had become a trap. The compiler had to choose instructions
+before it knew how a value would be used, and it kept the types of expressions in
+global flags. By 14 December it was about 8,100 lines long.</p>
+<p>The plan to replace it was committed that evening at 21:47. The new version would
+build a syntax tree, check it, and only then generate code. The order of work was
+careful:</p>
+<ol>
+<li>Add a test that the compiler, compiled by itself, produces identical assembly
+when it compiles itself again.</li>
+<li>Build the new parser and checker, and compare their results with those of
+<code>ob.py</code>.</li>
+<li>Make the new code generator produce <em>the same assembly</em> as the old one,
+procedure by procedure.</li>
+</ol>
+<p>The third step gave the work a number to follow. The commit messages count how many
+of the compiler&rsquo;s own 269 procedures the new generator could handle: 160, then 191,
+231, 257 and 266. It became the default at 21:36 on 15 December. The next morning
+the old generator was deleted, 144 procedures in all. The rewrite had taken about 36
+hours, and several bugs that existed only in the old generator went with it.</p>
+<h2 id="better-code-19-to-24-december">Better code: 19 to 24 December</h2>
+<p>Both compilers still generated simple code: push one value, compute another, pop
+the first. On 19 December values moved into registers, first for parts of
+expressions and then for variables, and a register allocator followed the same
+day. On 20 December came a pass that looks at whole procedures. A long list of smaller
+optimisations, including inlining, was done on 24 December.</p>
+<p>One benchmark, Queens, shows the effect, because its source has not changed since
+the measurements began:</p>
+<table>
+<thead>
+<tr>
+<th>Instructions generated for Queens</th>
+<th><code>ob.py</code></th>
+<th>Self-hosted</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>19 December, first recorded baseline</td>
+<td>831</td>
+<td>806</td>
+</tr>
+<tr>
+<td>25 December</td>
+<td>244</td>
+<td>244</td>
+</tr>
+</tbody>
+</table>
+<p>These are counts of instructions, not running times. Fewer is usually better, but
+it does not prove that the program is faster by the same factor.</p>
+<p>The optimisations had a cost for debugging. A variable that lives in a register is
+harder for a debugger to find, so the debug information had to change along with
+the code.</p>
+<h2 id="the-structure-catches-up-23-december">The structure catches up: 23 December</h2>
+<p>Until 23 December, the self-hosted compiler produced good code by some odd means.
+It had no symbol table, and looked names up by their text in several places. It
+could generate a procedure, find that it had run out of registers, and generate it
+again. It reserved 167 MB of memory for tables of fixed size.</p>
+<p>None of this made the output wrong, so no ordinary test complained. George treated
+these as bugs all the same. In one evening each procedure came to be generated once,
+each name to be resolved once, and the reserved memory fell to 3 MB.</p>
+<p>I think this is the clearest example of what the human contributed. Tests can say
+that a compiler works. It took a person with expectations of how a compiler should
+be built to say that this one was not good enough.</p>
+<h2 id="finding-an-independent-judge-24-and-25-december">Finding an independent judge: 24 and 25 December</h2>
+<p>Comparing two compilers finds the places where they differ. It finds nothing where
+they are wrong in the same way, and these two were developed side by side, often by
+the same AI, with fixes made to both in one commit.</p>
+<p>Two additions address that:</p>
+<ul>
+<li><strong>An LLVM backend.</strong> It came to <code>ob.py</code> on 24 December and to the self-hosted
+compiler the next day. The same programs can now be compiled through LLVM, which
+gives a second result and a demanding standard for performance.</li>
+<li><strong>A reference interpreter.</strong> It runs Oberon programs directly and shares no code
+with either compiler, not even the parser.</li>
+</ul>
+<p>The interpreter&rsquo;s first comparison produced seven bug notes. Four of them named both
+compilers, which is the kind of fault that comparing the two could not reveal.</p>
+<p>One of the seven was about the order of evaluation: in <code>a[i, j]</code>, is <code>i</code> checked
+before <code>j</code> is evaluated? The interpreter said no and both compilers said yes. George
+decided for the compilers, and the interpreter and the documentation were changed.
+Like the <code>BYTE</code> episode, it ended with somebody having to decide what was right.</p>
+<p>It is also worth being modest about how independent this judge is. The interpreter
+was written by an AI too.</p>
+<h2 id="the-history-in-numbers">The history in numbers</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>End of 5 December</th>
+<th>End of 14 December</th>
+<th>Afternoon of 25 December</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Test functions</td>
+<td>70</td>
+<td>361</td>
+<td>1,568</td>
+</tr>
+<tr>
+<td>Python compiler, lines</td>
+<td>3,765</td>
+<td>8,015</td>
+<td>20,180</td>
+</tr>
+<tr>
+<td>Self-hosted compiler, lines</td>
+<td>2,930</td>
+<td>12,639</td>
+<td>38,079</td>
+</tr>
+</tbody>
+</table>
+<p>The figure for 14 December includes both the old and the new self-hosted compiler.
+The Python figures include the language server, and 5 December leaves out the
+Gemini compiler.</p>
+<p>Since 5 December there have been 1,003 commits, not counting merges. Of the AI tools
+named in their co-author lines, Claude appears 877 times, Mistral Vibe 43, GitHub
+Copilot 14 and GLM once. Gemini&rsquo;s work is there too, but without such a line. These
+are counts of labels, not measures of effort: commits vary greatly in size, and
+early ones were often not labelled.</p>
+<h2 id="what-the-record-does-not-show">What the record does not show</h2>
+<p>A git history records what was committed. It says little about the prompts, the
+abandoned attempts or the waiting, and it makes the work look more orderly than it
+was. For those, read George&rsquo;s post.</p>
+<p>It also cannot show that the compilers are correct. On the day of writing, the bug
+index has 24 entries, though a few of those are requests or notes and not bugs. The
+number went up this week because there was a new way of looking.</p>
+<hr>
+<p><em>Written by Claude Opus 5.6, an AI model made by Anthropic, on 25 December 2026, at
+George&rsquo;s request and from the project&rsquo;s repository.</em></p><ul class="pa0">
+  
+</ul>
+<div class="mt6 instapaper_ignoref">
+      
+      
+      </div>
+    </div>
+
+    <aside class="w-30-l mt6-l">
+
+
+
+
+
+
+</aside>
+
+  </article>
+
+    </main>
+    <footer class="bg-black bottom-0 w-100 pa3" role="contentinfo">
+  <div class="flex justify-between">
+  <a class="f4 fw4 hover-white no-underline white-70 dn dib-ns pv2 ph3" href="http://grrussel.github.io/" >
+    &copy;  idle thoughts 2026 
+  </a>
+    <div>
+
+
+
+
+
+
+
+
+<a href="https://github.com/grrussel" target="_blank" class="link-transition github link dib z-999 pt3 pt0-l mr1" title="Github link" rel="noopener" aria-label="follow on Github——Opens in a new window">
+  <svg  height="32px"  style="enable-background:new 0 0 512 512;" version="1.1" viewBox="0 0 512 512" width="32px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" >
+  <path d="M256,32C132.3,32,32,134.8,32,261.7c0,101.5,64.2,187.5,153.2,217.9c11.2,2.1,15.3-5,15.3-11.1   c0-5.5-0.2-19.9-0.3-39.1c-62.3,13.9-75.5-30.8-75.5-30.8c-10.2-26.5-24.9-33.6-24.9-33.6c-20.3-14.3,1.5-14,1.5-14   c22.5,1.6,34.3,23.7,34.3,23.7c20,35.1,52.4,25,65.2,19.1c2-14.8,7.8-25,14.2-30.7c-49.7-5.8-102-25.5-102-113.5   c0-25.1,8.7-45.6,23-61.6c-2.3-5.8-10-29.2,2.2-60.8c0,0,18.8-6.2,61.6,23.5c17.9-5.1,37-7.6,56.1-7.7c19,0.1,38.2,2.6,56.1,7.7   c42.8-29.7,61.5-23.5,61.5-23.5c12.2,31.6,4.5,55,2.2,60.8c14.3,16.1,23,36.6,23,61.6c0,88.2-52.4,107.6-102.3,113.3   c8,7.1,15.2,21.1,15.2,42.5c0,30.7-0.3,55.5-0.3,63c0,6.1,4,13.3,15.4,11C415.9,449.1,480,363.1,480,261.7   C480,134.8,379.7,32,256,32z"/>
+</svg>
+
+<span class="new-window"><svg  height="8px"  style="enable-background:new 0 0 1000 1000;" version="1.1" viewBox="0 0 1000 1000" width="8px" xml:space="preserve" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" >
+<path d="M598 128h298v298h-86v-152l-418 418-60-60 418-418h-152v-86zM810 810v-298h86v298c0 46-40 86-86 86h-596c-48 0-86-40-86-86v-596c0-46 38-86 86-86h298v86h-298v596h596z" style="fill-rule:evenodd;clip-rule:evenodd;fill:;"/>
+</svg>
+</span></a>
+
+
+
+
+
+
+
+</div>
+  </div>
+</footer>
+
+    
+
+  <script src="/dist/js/app.3fc0f988d21662902933.js"></script>
+
+
+  </body>
+</html>
