@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 242" width="440" height="242" role="img" font-family="avenir next, avenir, helvetica, arial, sans-serif">
+<title>Number of test cases at the end of each day</title>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="0.0" y="16.0" text-anchor="start" fill="#191919" font-size="15" font-weight="bold">Test cases at end of day</text>
+<path d="M42 200.0H432" stroke="#aaa"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="36.0" y="204.0" text-anchor="end" fill="#666" font-size="12">0</text>
+<path d="M42 150.0H432" stroke="#dcdcdc"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="36.0" y="154.0" text-anchor="end" fill="#666" font-size="12">3,000</text>
+<path d="M42 100.0H432" stroke="#dcdcdc"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="36.0" y="104.0" text-anchor="end" fill="#666" font-size="12">6,000</text>
+<path d="M42 50.0H432" stroke="#dcdcdc"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="36.0" y="54.0" text-anchor="end" fill="#666" font-size="12">9,000</text>
+<path d="M42.0 198.3L61.6 191.3L81.2 190.9L100.7 190.8L120.3 190.8L139.9 190.8L159.5 190.8L179.1 190.8L198.6 186.7L218.2 159.3L237.8 144.8L257.4 134.4L276.9 127.8L296.5 124.2L316.1 106.3L335.7 93.4L355.3 85.8L374.8 77.9L394.4 67.4L414.0 57.2L414 200L42 200z" fill="#257de0" fill-opacity="0.12"/>
+<path d="M42.0 198.3L61.6 191.3L81.2 190.9L100.7 190.8L120.3 190.8L139.9 190.8L159.5 190.8L179.1 190.8L198.6 186.7L218.2 159.3L237.8 144.8L257.4 134.4L276.9 127.8L296.5 124.2L316.1 106.3L335.7 93.4L355.3 85.8L374.8 77.9L394.4 67.4L414.0 57.2" fill="none" stroke="#257de0" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="42.0" cy="198.3" r="4" fill="#257de0" stroke="#f4f4f4" stroke-width="2"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="44.0" y="188.3" text-anchor="start" fill="#191919" font-size="12">101</text>
+<circle cx="100.7" cy="190.8" r="4" fill="#257de0" stroke="#f4f4f4" stroke-width="2"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="100.7" y="181.8" text-anchor="middle" fill="#191919" font-size="12">549</text>
+<circle cx="218.2" cy="159.3" r="4" fill="#257de0" stroke="#f4f4f4" stroke-width="2"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="210.2" y="153.3" text-anchor="end" fill="#191919" font-size="12">2,444</text>
+<circle cx="316.1" cy="106.3" r="4" fill="#257de0" stroke="#f4f4f4" stroke-width="2"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="308.1" y="100.3" text-anchor="end" fill="#191919" font-size="12">5,619</text>
+<circle cx="414.0" cy="57.2" r="4" fill="#257de0" stroke="#f4f4f4" stroke-width="2"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="414.0" y="47.2" text-anchor="middle" fill="#191919" font-size="12">8,571</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="42.0" y="217.0" text-anchor="middle" fill="#666" font-size="12">5</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="100.7" y="217.0" text-anchor="middle" fill="#666" font-size="12">8</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="139.9" y="217.0" text-anchor="middle" fill="#666" font-size="12">10</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="179.1" y="217.0" text-anchor="middle" fill="#666" font-size="12">12</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="218.2" y="217.0" text-anchor="middle" fill="#666" font-size="12">14</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="257.4" y="217.0" text-anchor="middle" fill="#666" font-size="12">16</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="296.5" y="217.0" text-anchor="middle" fill="#666" font-size="12">18</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="335.7" y="217.0" text-anchor="middle" fill="#666" font-size="12">20</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="374.8" y="217.0" text-anchor="middle" fill="#666" font-size="12">22</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="414.0" y="217.0" text-anchor="middle" fill="#666" font-size="12">24</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="228.0" y="234.0" text-anchor="middle" fill="#666" font-size="12">December 2026</text>
+</svg>

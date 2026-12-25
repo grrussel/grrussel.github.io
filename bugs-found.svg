@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 468" width="440" height="468" role="img" font-family="avenir next, avenir, helvetica, arial, sans-serif">
+<title>Bugs found per day by severity, and still open at end of day</title>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="0.0" y="16.0" text-anchor="start" fill="#191919" font-size="15" font-weight="bold">Bugs found per day</text>
+<rect x="0" y="30" width="11" height="11" rx="2" fill="#ec4647"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="16.0" y="40.0" text-anchor="start" fill="#666" font-size="12">Silent code generation bug</text>
+<rect x="190" y="30" width="11" height="11" rx="2" fill="#f2a600"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="206.0" y="40.0" text-anchor="start" fill="#666" font-size="12">Crash or hang</text>
+<rect x="0" y="49" width="11" height="11" rx="2" fill="#257de0"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="16.0" y="59.0" text-anchor="start" fill="#666" font-size="12">Fails to compile or link</text>
+<rect x="190" y="49" width="11" height="11" rx="2" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="206.0" y="59.0" text-anchor="start" fill="#666" font-size="12">Other</text>
+<path d="M30 250.0H432" stroke="#aaa"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="24.0" y="254.0" text-anchor="end" fill="#666" font-size="12">0</text>
+<path d="M30 197.5H432" stroke="#dcdcdc"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="24.0" y="201.5" text-anchor="end" fill="#666" font-size="12">30</text>
+<path d="M30 145.0H432" stroke="#dcdcdc"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="24.0" y="149.0" text-anchor="end" fill="#666" font-size="12">60</text>
+<path d="M30 92.5H432" stroke="#dcdcdc"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="24.0" y="96.5" text-anchor="end" fill="#666" font-size="12">90</text>
+<path d="M32.6 250.0V231.2h16V250.0z" fill="#ec4647"/>
+<path d="M32.6 230.3V229.4h16V230.3z" fill="#f2a600"/>
+<path d="M32.6 228.6V155.9h16V228.6z" fill="#257de0"/>
+<path d="M32.6 155.1V142.0q0 -4 4 -4h8q4 0 4 4V155.1z" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="40.6" y="132.0" text-anchor="middle" fill="#191919" font-size="12">64</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="40.6" y="267.0" text-anchor="middle" fill="#666" font-size="12">6</text>
+<path d="M53.7 250.0V245.2h16V250.0z" fill="#ec4647"/>
+<path d="M53.7 244.3V243.4h16V244.3z" fill="#f2a600"/>
+<path d="M53.7 242.6V236.4h16V242.6z" fill="#257de0"/>
+<path d="M53.7 235.6V234.2h16V235.6z" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="61.7" y="228.2" text-anchor="middle" fill="#191919" font-size="12">9</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="61.7" y="267.0" text-anchor="middle" fill="#666" font-size="12">7</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="82.9" y="267.0" text-anchor="middle" fill="#666" font-size="12">8</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="104.1" y="267.0" text-anchor="middle" fill="#666" font-size="12">9</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="125.2" y="267.0" text-anchor="middle" fill="#666" font-size="12">10</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="146.4" y="267.0" text-anchor="middle" fill="#666" font-size="12">11</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="167.5" y="267.0" text-anchor="middle" fill="#666" font-size="12">12</text>
+<path d="M180.7 250.0V246.9h16V250.0z" fill="#ec4647"/>
+<path d="M180.7 246.1V243.4h16V246.1z" fill="#f2a600"/>
+<path d="M180.7 242.6V162.9h16V242.6z" fill="#257de0"/>
+<path d="M180.7 162.1V156.0q0 -4 4 -4h8q4 0 4 4V162.1z" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="188.7" y="146.0" text-anchor="middle" fill="#191919" font-size="12">56</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="188.7" y="267.0" text-anchor="middle" fill="#666" font-size="12">13</text>
+<path d="M201.8 250.0V239.9h16V250.0z" fill="#ec4647"/>
+<path d="M201.8 239.1V234.7h16V239.1z" fill="#f2a600"/>
+<path d="M201.8 233.8V204.9h16V233.8z" fill="#257de0"/>
+<path d="M201.8 204.1V202.8h16V204.1z" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="209.8" y="196.8" text-anchor="middle" fill="#191919" font-size="12">27</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="209.8" y="267.0" text-anchor="middle" fill="#666" font-size="12">14</text>
+<path d="M223.0 250.0V239.9h16V250.0z" fill="#ec4647"/>
+<path d="M223.0 239.1V238.2h16V239.1z" fill="#f2a600"/>
+<path d="M223.0 237.3V225.9h16V237.3z" fill="#257de0"/>
+<path d="M223.0 225.1V220.2h16V225.1z" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="231.0" y="214.2" text-anchor="middle" fill="#191919" font-size="12">17</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="231.0" y="267.0" text-anchor="middle" fill="#666" font-size="12">15</text>
+<path d="M244.2 250.0V245.2h16V250.0z" fill="#ec4647"/>
+<path d="M244.2 244.3V224.2h16V244.3z" fill="#257de0"/>
+<path d="M244.2 223.3V213.8q0 -4 4 -4h8q4 0 4 4V223.3z" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="252.2" y="203.8" text-anchor="middle" fill="#191919" font-size="12">23</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="252.2" y="267.0" text-anchor="middle" fill="#666" font-size="12">16</text>
+<path d="M265.3 250.0V248.7h16V250.0z" fill="#ec4647"/>
+<path d="M265.3 247.8V246.9h16V247.8z" fill="#f2a600"/>
+<path d="M265.3 246.1V229.4h16V246.1z" fill="#257de0"/>
+<path d="M265.3 228.6V223.8h16V228.6z" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="273.3" y="217.8" text-anchor="middle" fill="#191919" font-size="12">15</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="273.3" y="267.0" text-anchor="middle" fill="#666" font-size="12">17</text>
+<path d="M286.5 250.0V246.9h16V250.0z" fill="#ec4647"/>
+<path d="M286.5 246.1V245.2h16V246.1z" fill="#f2a600"/>
+<path d="M286.5 244.3V239.9h16V244.3z" fill="#257de0"/>
+<path d="M286.5 239.1V236.0h16V239.1z" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="294.5" y="230.0" text-anchor="middle" fill="#191919" font-size="12">8</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="294.5" y="267.0" text-anchor="middle" fill="#666" font-size="12">18</text>
+<path d="M307.6 250.0V243.4h16V250.0z" fill="#ec4647"/>
+<path d="M307.6 242.6V239.9h16V242.6z" fill="#f2a600"/>
+<path d="M307.6 239.1V199.7h16V239.1z" fill="#257de0"/>
+<path d="M307.6 198.8V192.8q0 -4 4 -4h8q4 0 4 4V198.8z" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="315.6" y="182.8" text-anchor="middle" fill="#191919" font-size="12">35</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="315.6" y="267.0" text-anchor="middle" fill="#666" font-size="12">19</text>
+<path d="M328.8 250.0V248.7h16V250.0z" fill="#f2a600"/>
+<path d="M328.8 247.8V234.7h16V247.8z" fill="#257de0"/>
+<path d="M328.8 233.8V230.8h16V233.8z" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="336.8" y="224.8" text-anchor="middle" fill="#191919" font-size="12">11</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="336.8" y="267.0" text-anchor="middle" fill="#666" font-size="12">20</text>
+<path d="M349.9 250.0V245.2h16V250.0z" fill="#ec4647"/>
+<path d="M349.9 244.3V239.9h16V244.3z" fill="#f2a600"/>
+<path d="M349.9 239.1V224.2h16V239.1z" fill="#257de0"/>
+<path d="M349.9 223.3V192.8q0 -4 4 -4h8q4 0 4 4V223.3z" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="357.9" y="182.8" text-anchor="middle" fill="#191919" font-size="12">35</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="357.9" y="267.0" text-anchor="middle" fill="#666" font-size="12">21</text>
+<path d="M371.1 250.0V241.7h16V250.0z" fill="#ec4647"/>
+<path d="M371.1 240.8V238.2h16V240.8z" fill="#f2a600"/>
+<path d="M371.1 237.3V218.9h16V237.3z" fill="#257de0"/>
+<path d="M371.1 218.1V187.5q0 -4 4 -4h8q4 0 4 4V218.1z" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="379.1" y="177.5" text-anchor="middle" fill="#191919" font-size="12">38</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="379.1" y="267.0" text-anchor="middle" fill="#666" font-size="12">22</text>
+<path d="M392.3 250.0V225.9h16V250.0z" fill="#ec4647"/>
+<path d="M392.3 225.1V217.2h16V225.1z" fill="#f2a600"/>
+<path d="M392.3 216.3V183.9h16V216.3z" fill="#257de0"/>
+<path d="M392.3 183.1V96.5q0 -4 4 -4h8q4 0 4 4V183.1z" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="400.3" y="86.5" text-anchor="middle" fill="#191919" font-size="12">90</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="400.3" y="267.0" text-anchor="middle" fill="#666" font-size="12">23</text>
+<path d="M413.4 250.0V239.9h16V250.0z" fill="#ec4647"/>
+<path d="M413.4 239.1V238.2h16V239.1z" fill="#f2a600"/>
+<path d="M413.4 237.3V232.9h16V237.3z" fill="#257de0"/>
+<path d="M413.4 232.1V229.5q0 -4 4 -4h8q4 0 4 4V232.1z" fill="#8a8a8a"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="421.4" y="219.5" text-anchor="middle" fill="#191919" font-size="12">14</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="421.4" y="267.0" text-anchor="middle" fill="#666" font-size="12">24</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="0.0" y="302.0" text-anchor="start" fill="#191919" font-size="15" font-weight="bold">Bugs still open at end of day</text>
+<path d="M30 430.0H432" stroke="#aaa"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="24.0" y="434.0" text-anchor="end" fill="#666" font-size="12">0</text>
+<path d="M30 378.0H432" stroke="#dcdcdc"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="24.0" y="382.0" text-anchor="end" fill="#666" font-size="12">40</text>
+<path d="M32.6 430.0V411.9q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="40.6" y="401.9" text-anchor="middle" fill="#191919" font-size="12">17</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="40.6" y="447.0" text-anchor="middle" fill="#666" font-size="12">6</text>
+<path d="M53.7 430.0V418.4q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="61.7" y="408.4" text-anchor="middle" fill="#191919" font-size="12">12</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="61.7" y="447.0" text-anchor="middle" fill="#666" font-size="12">7</text>
+<path d="M74.9 430.0V418.4q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="82.9" y="408.4" text-anchor="middle" fill="#191919" font-size="12">12</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="82.9" y="447.0" text-anchor="middle" fill="#666" font-size="12">8</text>
+<path d="M96.1 430.0V418.4q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="104.1" y="408.4" text-anchor="middle" fill="#191919" font-size="12">12</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="104.1" y="447.0" text-anchor="middle" fill="#666" font-size="12">9</text>
+<path d="M117.2 430.0V418.4q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="125.2" y="408.4" text-anchor="middle" fill="#191919" font-size="12">12</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="125.2" y="447.0" text-anchor="middle" fill="#666" font-size="12">10</text>
+<path d="M138.4 430.0V418.4q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="146.4" y="408.4" text-anchor="middle" fill="#191919" font-size="12">12</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="146.4" y="447.0" text-anchor="middle" fill="#666" font-size="12">11</text>
+<path d="M159.5 430.0V418.4q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="167.5" y="408.4" text-anchor="middle" fill="#191919" font-size="12">12</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="167.5" y="447.0" text-anchor="middle" fill="#666" font-size="12">12</text>
+<path d="M180.7 430.0V367.7q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="188.7" y="357.7" text-anchor="middle" fill="#191919" font-size="12">51</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="188.7" y="447.0" text-anchor="middle" fill="#666" font-size="12">13</text>
+<path d="M201.8 430.0V366.4q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="209.8" y="356.4" text-anchor="middle" fill="#191919" font-size="12">52</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="209.8" y="447.0" text-anchor="middle" fill="#666" font-size="12">14</text>
+<path d="M223.0 430.0V353.4q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="231.0" y="343.4" text-anchor="middle" fill="#191919" font-size="12">62</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="231.0" y="447.0" text-anchor="middle" fill="#666" font-size="12">15</text>
+<path d="M244.2 430.0V337.8q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="252.2" y="327.8" text-anchor="middle" fill="#191919" font-size="12">74</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="252.2" y="447.0" text-anchor="middle" fill="#666" font-size="12">16</text>
+<path d="M265.3 430.0V374.2q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="273.3" y="364.2" text-anchor="middle" fill="#191919" font-size="12">46</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="273.3" y="447.0" text-anchor="middle" fill="#666" font-size="12">17</text>
+<path d="M286.5 430.0V366.4q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="294.5" y="356.4" text-anchor="middle" fill="#191919" font-size="12">52</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="294.5" y="447.0" text-anchor="middle" fill="#666" font-size="12">18</text>
+<path d="M307.6 430.0V385.9q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="315.6" y="375.9" text-anchor="middle" fill="#191919" font-size="12">37</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="315.6" y="447.0" text-anchor="middle" fill="#666" font-size="12">19</text>
+<path d="M328.8 430.0V418.4q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="336.8" y="408.4" text-anchor="middle" fill="#191919" font-size="12">12</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="336.8" y="447.0" text-anchor="middle" fill="#666" font-size="12">20</text>
+<path d="M349.9 430.0V392.4q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="357.9" y="382.4" text-anchor="middle" fill="#191919" font-size="12">32</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="357.9" y="447.0" text-anchor="middle" fill="#666" font-size="12">21</text>
+<path d="M371.1 430.0V419.7q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="379.1" y="409.7" text-anchor="middle" fill="#191919" font-size="12">11</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="379.1" y="447.0" text-anchor="middle" fill="#666" font-size="12">22</text>
+<path d="M392.3 430.0V422.3q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="400.3" y="412.3" text-anchor="middle" fill="#191919" font-size="12">9</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="400.3" y="447.0" text-anchor="middle" fill="#666" font-size="12">23</text>
+<path d="M413.4 430.0V415.8q0 -4 4 -4h8q4 0 4 4V430.0z" fill="#4d4d4d"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="421.4" y="405.8" text-anchor="middle" fill="#191919" font-size="12">14</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="421.4" y="447.0" text-anchor="middle" fill="#666" font-size="12">24</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="231.0" y="464.0" text-anchor="middle" fill="#666" font-size="12">December 2026</text>
+</svg>

@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 755" width="440" height="755" role="img" font-family="avenir next, avenir, helvetica, arial, sans-serif">
+<title>Lines of code and of comments at the end of each day, by part of the project and language</title>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="0.0" y="16.0" text-anchor="start" fill="#191919" font-size="15" font-weight="bold">Lines of code at end of day, without comments</text>
+<rect x="0" y="28" width="11" height="11" rx="2" fill="#257de0"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="16.0" y="38.0" text-anchor="start" fill="#666" font-size="12">Oberon</text>
+<rect x="76" y="28" width="11" height="11" rx="2" fill="#f2a600"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="92.0" y="38.0" text-anchor="start" fill="#666" font-size="12">Python</text>
+<rect x="150" y="28" width="11" height="11" rx="2" fill="#1b9e6f"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="166.0" y="38.0" text-anchor="start" fill="#666" font-size="12">C, C++ and assembly</text>
+<path d="M34 216.0H432" stroke="#aaa"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="28.0" y="220.0" text-anchor="end" fill="#666" font-size="12">0</text>
+<path d="M34 144.0H432" stroke="#dcdcdc"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="28.0" y="148.0" text-anchor="end" fill="#666" font-size="12">20k</text>
+<path d="M34.0 205.7L54.9 201.5L75.9 198.0L96.8 198.0L117.8 198.0L138.7 198.0L159.7 198.0L180.6 198.0L201.6 192.2L222.5 186.4L243.5 186.4L264.4 173.9L285.4 174.3L306.3 174.0L327.3 166.7L348.2 149.1L369.2 145.1L390.1 144.3L411.1 142.8L432.0 127.0L432.0 216.0L411.1 216.0L390.1 216.0L369.2 216.0L348.2 216.0L327.3 216.0L306.3 216.0L285.4 216.0L264.4 216.0L243.5 216.0L222.5 216.0L201.6 216.0L180.6 216.0L159.7 216.0L138.7 216.0L117.8 216.0L96.8 216.0L75.9 216.0L54.9 216.0L34.0 216.0z" fill="#257de0" stroke="#f4f4f4" stroke-width="1"/>
+<path d="M34.0 188.6L54.9 178.6L75.9 172.0L96.8 172.0L117.8 172.0L138.7 172.0L159.7 172.0L180.6 172.0L201.6 166.6L222.5 158.3L243.5 158.0L264.4 143.9L285.4 142.9L306.3 142.2L327.3 127.3L348.2 101.2L369.2 96.1L390.1 95.8L411.1 94.4L432.0 72.0L432.0 127.0L411.1 142.8L390.1 144.3L369.2 145.1L348.2 149.1L327.3 166.7L306.3 174.0L285.4 174.3L264.4 173.9L243.5 186.4L222.5 186.4L201.6 192.2L180.6 198.0L159.7 198.0L138.7 198.0L117.8 198.0L96.8 198.0L75.9 198.0L54.9 201.5L34.0 205.7z" fill="#f2a600" stroke="#f4f4f4" stroke-width="1"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="34.0" y="66.0" text-anchor="start" fill="#191919" font-size="13" font-weight="bold">Compilers and tools</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="432.0" y="66.0" text-anchor="end" fill="#191919" font-size="12">39,996</text>
+<path d="M34 412.6H432" stroke="#aaa"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="28.0" y="416.6" text-anchor="end" fill="#666" font-size="12">0</text>
+<path d="M34 340.6H432" stroke="#dcdcdc"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="28.0" y="344.6" text-anchor="end" fill="#666" font-size="12">20k</text>
+<path d="M34 268.6H432" stroke="#dcdcdc"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="28.0" y="272.6" text-anchor="end" fill="#666" font-size="12">40k</text>
+<path d="M34.0 411.0L54.9 411.1L75.9 411.1L96.8 411.1L117.8 411.1L138.7 411.1L159.7 411.1L180.6 411.1L201.6 410.9L222.5 410.4L243.5 410.4L264.4 407.2L285.4 397.5L306.3 396.4L327.3 388.6L348.2 387.1L369.2 379.8L390.1 379.1L411.1 378.8L432.0 378.8L432.0 412.6L411.1 412.6L390.1 412.6L369.2 412.6L348.2 412.6L327.3 412.6L306.3 412.6L285.4 412.6L264.4 412.6L243.5 412.6L222.5 412.6L201.6 412.6L180.6 412.6L159.7 412.6L138.7 412.6L117.8 412.6L96.8 412.6L75.9 412.6L54.9 412.6L34.0 412.6z" fill="#257de0" stroke="#f4f4f4" stroke-width="1"/>
+<path d="M34.0 399.8L54.9 387.2L75.9 385.2L96.8 385.1L117.8 385.1L138.7 385.1L159.7 385.1L180.6 385.1L201.6 378.6L222.5 372.7L243.5 356.4L264.4 340.8L285.4 322.1L306.3 318.1L327.3 294.4L348.2 284.8L369.2 271.0L390.1 262.2L411.1 257.3L432.0 250.0L432.0 378.8L411.1 378.8L390.1 379.1L369.2 379.8L348.2 387.1L327.3 388.6L306.3 396.4L285.4 397.5L264.4 407.2L243.5 410.4L222.5 410.4L201.6 410.9L180.6 411.1L159.7 411.1L138.7 411.1L117.8 411.1L96.8 411.1L75.9 411.1L54.9 411.1L34.0 411.0z" fill="#f2a600" stroke="#f4f4f4" stroke-width="1"/>
+<path d="M34.0 399.8L54.9 387.2L75.9 385.2L96.8 385.1L117.8 385.1L138.7 385.1L159.7 385.1L180.6 385.1L201.6 378.6L222.5 372.7L243.5 356.4L264.4 340.8L285.4 322.1L306.3 318.1L327.3 294.4L348.2 284.8L369.2 271.0L390.1 262.1L411.1 257.2L432.0 250.0L432.0 250.0L411.1 257.3L390.1 262.2L369.2 271.0L348.2 284.8L327.3 294.4L306.3 318.1L285.4 322.1L264.4 340.8L243.5 356.4L222.5 372.7L201.6 378.6L180.6 385.1L159.7 385.1L138.7 385.1L117.8 385.1L96.8 385.1L75.9 385.2L54.9 387.2L34.0 399.8z" fill="#1b9e6f" stroke="#f4f4f4" stroke-width="1"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="34.0" y="244.0" text-anchor="start" fill="#191919" font-size="13" font-weight="bold">Tests, fuzzing and benchmarks</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="432.0" y="244.0" text-anchor="end" fill="#191919" font-size="12">45,175</text>
+<path d="M34 542.6H432" stroke="#aaa"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="28.0" y="546.6" text-anchor="end" fill="#666" font-size="12">0</text>
+<path d="M34 470.6H432" stroke="#dcdcdc"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="28.0" y="474.6" text-anchor="end" fill="#666" font-size="12">20k</text>
+<path d="M34.0 542.5L54.9 540.7L75.9 540.7L96.8 540.7L117.8 540.7L138.7 540.7L159.7 540.7L180.6 540.7L201.6 538.1L222.5 537.2L243.5 517.1L264.4 511.0L285.4 496.4L306.3 495.1L327.3 484.8L348.2 471.0L369.2 450.1L390.1 447.9L411.1 448.2L432.0 446.6L432.0 542.6L411.1 542.6L390.1 542.6L369.2 542.6L348.2 542.6L327.3 542.6L306.3 542.6L285.4 542.6L264.4 542.6L243.5 542.6L222.5 542.6L201.6 542.6L180.6 542.6L159.7 542.6L138.7 542.6L117.8 542.6L96.8 542.6L75.9 542.6L54.9 542.6L34.0 542.6z" fill="#257de0" stroke="#f4f4f4" stroke-width="1"/>
+<path d="M34.0 541.0L54.9 539.2L75.9 539.2L96.8 539.2L117.8 539.2L138.7 539.2L159.7 539.2L180.6 539.2L201.6 536.6L222.5 535.7L243.5 515.6L264.4 509.6L285.4 495.0L306.3 495.1L327.3 484.8L348.2 471.0L369.2 450.1L390.1 447.9L411.1 448.2L432.0 446.6L432.0 446.6L411.1 448.2L390.1 447.9L369.2 450.1L348.2 471.0L327.3 484.8L306.3 495.1L285.4 496.4L264.4 511.0L243.5 517.1L222.5 537.2L201.6 538.1L180.6 540.7L159.7 540.7L138.7 540.7L117.8 540.7L96.8 540.7L75.9 540.7L54.9 540.7L34.0 542.5z" fill="#f2a600" stroke="#f4f4f4" stroke-width="1"/>
+<path d="M34.0 540.9L54.9 539.1L75.9 539.1L96.8 539.1L117.8 539.1L138.7 539.1L159.7 539.1L180.6 539.1L201.6 536.5L222.5 535.6L243.5 515.6L264.4 509.5L285.4 494.9L306.3 495.1L327.3 484.8L348.2 471.0L369.2 450.1L390.1 447.9L411.1 448.2L432.0 446.6L432.0 446.6L411.1 448.2L390.1 447.9L369.2 450.1L348.2 471.0L327.3 484.8L306.3 495.1L285.4 495.0L264.4 509.6L243.5 515.6L222.5 535.7L201.6 536.6L180.6 539.2L159.7 539.2L138.7 539.2L117.8 539.2L96.8 539.2L75.9 539.2L54.9 539.2L34.0 541.0z" fill="#1b9e6f" stroke="#f4f4f4" stroke-width="1"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="34.0" y="440.6" text-anchor="start" fill="#191919" font-size="13" font-weight="bold">Apps: games, demos, debugger, REPL</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="432.0" y="440.6" text-anchor="end" fill="#191919" font-size="12">26,675</text>
+<path d="M34 593.0H432" stroke="#aaa"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="28.0" y="597.0" text-anchor="end" fill="#666" font-size="12">0</text>
+<path d="M34.0 592.6L54.9 592.5L75.9 592.5L96.8 592.5L117.8 592.5L138.7 592.5L159.7 592.5L180.6 592.5L201.6 592.3L222.5 588.8L243.5 586.7L264.4 585.0L285.4 584.3L306.3 583.1L327.3 579.4L348.2 579.4L369.2 579.4L390.1 577.0L411.1 576.6L432.0 576.6L432.0 593.0L411.1 593.0L390.1 593.0L369.2 593.0L348.2 593.0L327.3 593.0L306.3 593.0L285.4 593.0L264.4 593.0L243.5 593.0L222.5 593.0L201.6 593.0L180.6 593.0L159.7 593.0L138.7 593.0L117.8 593.0L96.8 593.0L75.9 593.0L54.9 593.0L34.0 593.0z" fill="#257de0" stroke="#f4f4f4" stroke-width="1"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="34.0" y="570.6" text-anchor="start" fill="#191919" font-size="13" font-weight="bold">Library</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="432.0" y="570.6" text-anchor="end" fill="#191919" font-size="12">4,533</text>
+<path d="M34 641.0H432" stroke="#aaa"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="28.0" y="645.0" text-anchor="end" fill="#666" font-size="12">0</text>
+<path d="M34.0 639.6L54.9 639.3L75.9 639.3L96.8 639.3L117.8 639.3L138.7 639.3L159.7 639.3L180.6 639.3L201.6 636.6L222.5 636.6L243.5 633.8L264.4 632.6L285.4 632.0L306.3 631.8L327.3 630.6L348.2 629.9L369.2 629.6L390.1 631.0L411.1 631.0L432.0 631.0L432.0 641.0L411.1 641.0L390.1 641.0L369.2 641.0L348.2 641.0L327.3 641.0L306.3 641.0L285.4 641.0L264.4 641.0L243.5 641.0L222.5 641.0L201.6 641.0L180.6 641.0L159.7 641.0L138.7 641.0L117.8 641.0L96.8 641.0L75.9 641.0L54.9 641.0L34.0 641.0z" fill="#1b9e6f" stroke="#f4f4f4" stroke-width="1"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="34.0" y="621.0" text-anchor="start" fill="#191919" font-size="13" font-weight="bold">Runtime</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="432.0" y="625.0" text-anchor="end" fill="#191919" font-size="12">2,776</text>
+<path d="M34 709.7H432" stroke="#aaa"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="28.0" y="713.7" text-anchor="end" fill="#666" font-size="12">0</text>
+<path d="M34.0 709.7L54.9 708.9L75.9 708.7L96.8 708.7L117.8 708.7L138.7 708.7L159.7 708.7L180.6 708.7L201.6 707.6L222.5 707.0L243.5 704.5L264.4 703.1L285.4 700.5L306.3 700.0L327.3 697.6L348.2 695.5L369.2 693.1L390.1 691.5L411.1 690.9L432.0 689.7L432.0 709.7L411.1 709.7L390.1 709.7L369.2 709.7L348.2 709.7L327.3 709.7L306.3 709.7L285.4 709.7L264.4 709.7L243.5 709.7L222.5 709.7L201.6 709.7L180.6 709.7L159.7 709.7L138.7 709.7L117.8 709.7L96.8 709.7L75.9 709.7L54.9 709.7L34.0 709.7z" fill="#257de0" stroke="#f4f4f4" stroke-width="1"/>
+<path d="M34.0 708.9L54.9 705.5L75.9 705.2L96.8 705.2L117.8 705.2L138.7 705.2L159.7 705.2L180.6 705.2L201.6 703.5L222.5 702.4L243.5 699.2L264.4 696.6L285.4 693.0L306.3 692.4L327.3 688.0L348.2 684.4L369.2 681.5L390.1 679.1L411.1 678.4L432.0 676.2L432.0 689.7L411.1 690.9L390.1 691.5L369.2 693.1L348.2 695.5L327.3 697.6L306.3 700.0L285.4 700.5L264.4 703.1L243.5 704.5L222.5 707.0L201.6 707.6L180.6 708.7L159.7 708.7L138.7 708.7L117.8 708.7L96.8 708.7L75.9 708.7L54.9 708.9L34.0 709.7z" fill="#f2a600" stroke="#f4f4f4" stroke-width="1"/>
+<path d="M34.0 708.9L54.9 705.4L75.9 705.1L96.8 705.1L117.8 705.1L138.7 705.1L159.7 705.1L180.6 705.1L201.6 703.4L222.5 702.3L243.5 698.6L264.4 695.8L285.4 692.1L306.3 691.4L327.3 686.9L348.2 683.2L369.2 680.2L390.1 677.9L411.1 677.2L432.0 675.0L432.0 676.2L411.1 678.4L390.1 679.1L369.2 681.5L348.2 684.4L327.3 688.0L306.3 692.4L285.4 693.0L264.4 696.6L243.5 699.2L222.5 702.4L201.6 703.5L180.6 705.2L159.7 705.2L138.7 705.2L117.8 705.2L96.8 705.2L75.9 705.2L54.9 705.5L34.0 708.9z" fill="#1b9e6f" stroke="#f4f4f4" stroke-width="1"/>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="34.0" y="669.0" text-anchor="start" fill="#191919" font-size="13" font-weight="bold">Comments, in all of the above</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="432.0" y="669.0" text-anchor="end" fill="#191919" font-size="12">9,656</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="34.0" y="726.7" text-anchor="middle" fill="#666" font-size="12">5</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="54.9" y="726.7" text-anchor="middle" fill="#666" font-size="12">6</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="75.9" y="726.7" text-anchor="middle" fill="#666" font-size="12">7</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="96.8" y="726.7" text-anchor="middle" fill="#666" font-size="12">8</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="117.8" y="726.7" text-anchor="middle" fill="#666" font-size="12">9</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="138.7" y="726.7" text-anchor="middle" fill="#666" font-size="12">10</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="159.7" y="726.7" text-anchor="middle" fill="#666" font-size="12">11</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="180.6" y="726.7" text-anchor="middle" fill="#666" font-size="12">12</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="201.6" y="726.7" text-anchor="middle" fill="#666" font-size="12">13</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="222.5" y="726.7" text-anchor="middle" fill="#666" font-size="12">14</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="243.5" y="726.7" text-anchor="middle" fill="#666" font-size="12">15</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="264.4" y="726.7" text-anchor="middle" fill="#666" font-size="12">16</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="285.4" y="726.7" text-anchor="middle" fill="#666" font-size="12">17</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="306.3" y="726.7" text-anchor="middle" fill="#666" font-size="12">18</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="327.3" y="726.7" text-anchor="middle" fill="#666" font-size="12">19</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="348.2" y="726.7" text-anchor="middle" fill="#666" font-size="12">20</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="369.2" y="726.7" text-anchor="middle" fill="#666" font-size="12">21</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="390.1" y="726.7" text-anchor="middle" fill="#666" font-size="12">22</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="411.1" y="726.7" text-anchor="middle" fill="#666" font-size="12">23</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="432.0" y="726.7" text-anchor="middle" fill="#666" font-size="12">24</text>
+<text paint-order="stroke" stroke="#f4f4f4" stroke-width="4" x="233.0" y="747.7" text-anchor="middle" fill="#666" font-size="12">December 2026</text>
+</svg>

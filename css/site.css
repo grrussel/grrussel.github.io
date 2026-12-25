@@ -1,0 +1,72 @@
+/* Additions to the ananke theme, loaded through custom_css in config.toml. */
+
+/* The theme does not style tables in posts. */
+.nested-copy-line-height table {
+  width: 100%;
+  margin: 1.5em 0;
+  border-collapse: collapse;
+  font-size: .85em;
+  line-height: 1.4;
+}
+
+.nested-copy-line-height th,
+.nested-copy-line-height td {
+  padding: .5em .75em;
+  border-bottom: 1px solid #ccc;
+  text-align: left;
+  vertical-align: top;
+}
+
+.nested-copy-line-height th {
+  border-bottom: 2px solid #999;
+}
+
+.nested-copy-line-height th:first-child,
+.nested-copy-line-height td:first-child {
+  padding-left: 0;
+}
+
+/* Inline code looks larger than the serif text at the same size. */
+.nested-copy-line-height :not(pre) > code {
+  font-size: .85em;
+}
+
+/* Wide tables scroll on a phone instead of widening the page. */
+@media (max-width: 30em) {
+  .nested-copy-line-height table {
+    display: block;
+    overflow-x: auto;
+  }
+}
+
+/* Table of contents: above the text, or top right when there is room. */
+.post-toc ul {
+  margin: 0;
+}
+
+.post-toc li {
+  margin-bottom: .5em;
+}
+
+@media (min-width: 60em) {
+  .post-with-toc {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+  }
+
+  .post-with-toc > * {
+    grid-column: 1;
+  }
+
+  .post-with-toc > .post-text {
+    width: auto;
+    min-width: 0;
+  }
+
+  .post-with-toc > .post-toc {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+    align-self: start;
+    margin-top: 2rem;
+  }
+}
